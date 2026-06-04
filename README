@@ -1,0 +1,60 @@
+# RAG PDF Assistant
+
+A beginner Retrieval-Augmented Generation (RAG) project built using Python.
+
+## Project Overview
+
+This project reads a PDF document, extracts text, splits it into chunks, converts the chunks into embeddings, and retrieves the most relevant chunk based on a user's question.
+
+## Features
+
+* Read PDF files using PyPDF
+* Extract text from PDF documents
+* Split text into chunks
+* Generate embeddings using Sentence Transformers
+* Perform similarity search using Cosine Similarity
+* Retrieve the most relevant chunk for a user query
+
+## Technologies Used
+
+* Python
+* PyPDF
+* Sentence Transformers
+* Scikit-learn
+
+## Project Workflow
+
+PDF
+→ Text Extraction
+→ Chunking
+→ Embeddings
+→ User Question
+→ Question Embedding
+→ Similarity Search
+→ Retrieve Relevant Chunk
+
+## Example Query
+
+Question:
+What is RLHF?
+
+Output:
+RLHF stands for Reinforcement Learning from Human Feedback. It helps align model responses with human preferences.
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+* PDF processing
+* Text chunking
+* Embeddings
+* Cosine similarity
+* Information retrieval
+* Fundamentals of RAG systems
+
+## Future Improvements
+
+* Integrate an LLM for answer generation
+* Use a vector database
+* Build a conversational RAG chatbot
+* Implement LangChain and LangGraph
